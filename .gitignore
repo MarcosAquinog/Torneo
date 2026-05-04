@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.acr_name.txt
+test_payload.json
+test_model.py
